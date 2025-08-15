@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "name": "Kho-Kho Legends",
+    "description": "Learn teamwork through Kho-Kho stories.",
+    "image": "/images/kho-kho.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Kabaddi Warriors",
+    "description": "Understand courage through Kabaddi challenges.",
+    "image": "/images/kabaddi.jpg"
+  }
+]
